@@ -1,4 +1,3 @@
-
 const { Telegraf } = require("telegraf");
 const { spawn } = require('child_process');
 const { pipeline } = require('stream/promises');
@@ -1818,15 +1817,11 @@ bot.start(async (ctx) => {
   const runtimeStatus = formatRuntime();
   const memoryStatus = formatMemory();
   const menuMessage = ` 
-<blockquote>
-Hallo, welcome to bot<b>Sky Vocaloid</b>
+<blockquote>Hallo, welcome to bot<b>Sky Vocaloid</b>
 ini adalah bot yang di buat @LalzzXiter 
 untuk pembasmi para penipu dengan cara
-mengirim bug / function crash. 
-</blockquote>
-<blockquote>
-Pencet Button Dibawah Untuk Menu Selanjutnya.
-</blockquote>
+mengirim bug / function crash. </blockquote>
+<blockquote>Pencet Button Dibawah Untuk Menu Selanjutnya.</blockquote>
 `;
 
   const keyboard = [
@@ -1854,16 +1849,11 @@ bot.action("/start", async (ctx) => {
   const runtimeStatus = formatRuntime();
 
   const menuMessage = `
-<blockquote>
-<blockquote>
-Hallo, welcome to bot<b>Sky Vocaloid</b>
+<blockquote>Hallo, welcome to bot<b>Sky Vocaloid</b>
 ini adalah bot yang di buat @LalzzXiter 
 untuk pembasmi para penipu dengan cara
-mengirim bug / function crash. 
-</blockquote>
-<blockquote>
-Pencet Button Dibawah Untuk Menu Selanjutnya.
-</blockquote>
+mengirim bug / function crash. </blockquote>
+<blockquote>Pencet Button Dibawah Untuk Menu Selanjutnya.</blockquote>
 `;
   const keyboard = [
         [
